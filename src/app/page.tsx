@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import React, { useCallback, useEffect, useRef, useState } from "react";
 import { Brain, Settings, ShieldAlert, Trash2 } from "lucide-react";
 import { ChatFeed } from "@/components/ChatFeed";
@@ -619,6 +620,15 @@ export default function UltronHomePage() {
             onSubmitCommand={handleSubmitCommand}
             pushToTalkSignal={pushToTalkSignal}
           />
+          <div className="mt-2.5 flex items-center justify-center gap-3 text-[11px] text-ultron-muted">
+            <Link href="/privacy" className="hover:text-red-200">
+              Privacy Policy
+            </Link>
+            <span>·</span>
+            <Link href="/terms" className="hover:text-red-200">
+              Terms of Service
+            </Link>
+          </div>
         </footer>
       </div>
 
