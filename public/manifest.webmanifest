@@ -1,0 +1,18 @@
+{
+  "name": "Ultron AI Assistant",
+  "short_name": "Ultron",
+  "description": "Personal voice AI assistant with Gemini brain, ElevenLabs voice, YouTube, Calendar, Stocks, and long-term memory.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#070305",
+  "theme_color": "#070305",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

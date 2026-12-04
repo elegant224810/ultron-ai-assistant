@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="#070305" />
+  <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#ff4d6d" stop-opacity="0.95" />
+    <stop offset="45%" stop-color="#ef233c" stop-opacity="0.45" />
+    <stop offset="100%" stop-color="#070305" stop-opacity="0" />
+  </radialGradient>
+  <circle cx="256" cy="256" r="210" fill="url(#coreGlow)" />
+  <circle cx="256" cy="256" r="168" stroke="#ef233c" stroke-opacity="0.45" stroke-width="6" stroke-dasharray="28 16" />
+  <circle cx="256" cy="256" r="122" stroke="#ff6b4a" stroke-opacity="0.7" stroke-width="4" stroke-dasharray="60 22" />
+  <circle cx="256" cy="256" r="76" fill="#18050a" stroke="#ff2a4b" stroke-width="6" />
+  <circle cx="256" cy="256" r="36" fill="#ff2a4b" />
+  <circle cx="256" cy="256" r="16" fill="#ffd6dc" />
+</svg>
